@@ -20,7 +20,6 @@
         "drupal/ui_patterns": "^2.0",
         "drupal/pathauto": "^1.16",
         "drupal/redirect": "^1.13 || 1.x-dev",
-        "drupal/editoria11y": "^3.0",
         "drupal/devel": "^5.6"
     }
 }

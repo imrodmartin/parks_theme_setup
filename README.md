@@ -12,7 +12,7 @@ It does six things:
    Module 2 needs
 4. Places the theme's 11 default blocks
 5. Downloads, **without enabling**, the contributed modules trainees turn on
-   later: Pathauto (and Token), Redirect, Editoria11y and Devel
+   later: Pathauto (and Token), Redirect and Devel
 6. Downloads the **parks_demo_content** recipe applied in Learning Module 2
 
 Drush cannot be installed on Drupal 12.0.0 (its dependencies need Symfony 6 or
@@ -85,8 +85,8 @@ That message means the cache is stale, not that the theme is missing.
 
 `composer require` installs the theme to `themes/custom/parks_theme`, this recipe
 to `recipes/parks_theme_setup`, the demo content recipe to
-`recipes/parks_demo_content`, and UI Patterns, Pathauto, Token, Redirect,
-Editoria11y and Devel to `modules/contrib`. Only UI Patterns is enabled.
+`recipes/parks_demo_content`, and UI Patterns, Pathauto, Token, Redirect
+and Devel to `modules/contrib`. Only UI Patterns is enabled.
 
 Drupal then **unpacks** the recipe: its dependencies are hoisted into your root
 `composer.json` and the recipe itself is removed from your requirements. The
@@ -99,8 +99,8 @@ afterwards.
 Core's `dr` has no `config:get` or `pm:list`, so check in the browser:
 
 - **Appearance**: Parks Theme is the default theme.
-- **Extend**: UI Patterns and Datetime Range are enabled; Pathauto, Redirect,
-  Editoria11y and Devel are listed but not enabled.
+- **Extend**: UI Patterns and Datetime Range are enabled; Pathauto, Redirect
+  and Devel are listed but not enabled.
 
 Then visit **Structure > Block layout**. The Parks Theme tab should show blocks
 already placed in Header, Primary menu, Breadcrumb, Content and Footer.
