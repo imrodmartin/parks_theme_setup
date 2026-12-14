@@ -1,8 +1,13 @@
 {
     "name": "imrodmartin/parks_theme_setup",
-    "description": "Installs Parks Theme, makes it the default front-end theme, enables UI Patterns so the theme's seven components are placeable in Layout Builder, and enables Datetime Range.",
+    "description": "Installs Parks Theme, makes it the default front-end theme, enables UI Patterns and Datetime Range, and downloads (without enabling) the contributed modules and the demo content recipe the course uses later.",
     "type": "drupal-recipe",
-    "keywords": ["Drupal", "recipe", "theme", "training"],
+    "keywords": [
+        "Drupal",
+        "recipe",
+        "theme",
+        "training"
+    ],
     "license": "GPL-2.0-or-later",
     "homepage": "https://github.com/imrodmartin/parks_theme_setup",
     "support": {
@@ -11,6 +16,11 @@
     },
     "require": {
         "imrodmartin/parks_theme": "^1.0",
-        "drupal/ui_patterns": "^2.0"
+        "imrodmartin/parks_demo_content": "^1.0",
+        "drupal/ui_patterns": "^2.0",
+        "drupal/pathauto": "^1.16",
+        "drupal/redirect": "^1.13 || 1.x-dev",
+        "drupal/editoria11y": "^3.0",
+        "drupal/devel": "^5.6"
     }
 }

@@ -1,5 +1,5 @@
 name: 'Parks Theme Setup'
-description: 'Installs Parks Theme and makes it the default front-end theme, enables UI Patterns so the theme''s seven components are placeable in Layout Builder, and enables Datetime Range for the Session dates field. Applied by trainees at the end of Learning Module 1.'
+description: 'Installs Parks Theme and makes it the default front-end theme, enables UI Patterns so the theme''s seven components are placeable in Layout Builder, and enables Datetime Range for the Session dates field. Its Composer package also downloads, without enabling, the contributed modules and the demo content recipe used later in the course. Applied by trainees at the end of Learning Module 1.'
 type: 'Theme'
 
 install:
